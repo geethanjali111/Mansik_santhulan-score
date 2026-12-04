@@ -1,7 +1,11 @@
 (() => {
   "use strict";
 
+<<<<<<< HEAD
   const API_BASE = "https://mansik-santhulan-score-2.onrender.com";
+=======
+  const API_BASE = "http://127.0.0.1:2200";
+>>>>>>> a19a904af40271f57d62d280dde4bd934c5cc962
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
