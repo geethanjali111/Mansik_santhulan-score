@@ -8,7 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 model = joblib.load('Mental_Health_Model.pkl')
 top_countries = ['Other','India','USA','Canada','Australia','UK','Germany','Mexico','Turkey','France']
 
-app = FastAPI(telemetry={"logs":Falses})
+app = FastAPI(telemetry={"logs":False})
 
 app.add_middleware(
     CORSMiddleware,
